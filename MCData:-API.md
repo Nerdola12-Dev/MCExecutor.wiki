@@ -48,15 +48,15 @@ You only need to call it manually if running the script outside of MCExecutor.
 
 # 🛠️ Functions Reference
 ## 🧾 General Commands
-1. `MCData.give("@a", "minecraft:diamond", "{}", 1, MCData.Type.start())`
-2. `MCData.teleport("@p", MCData.Vector3(100, 64, 100), MCData.angle(0, 0), MCData.Type.loop())`
+1. `MCData.give(MCData.Entity.all_players(), "minecraft:diamond", "{}", 1, MCData.Type.start())`
+2. `MCData.teleport("MCData.Entity.closest_player()", MCData.Vector3(100, 64, 100), MCData.angle(0, 0), MCData.Type.loop())`
 3. `MCData.summon("minecraft:zombie", MCData.Vector3(100, 64, 100), "", MCData.Type.start())`
 4. `MCData.execute(["if score @a kills matches 10.."], "say Congrats!", MCData.Type.loop())`
 ## 🧮 Scoreboards
 1. `MCData.scoreboards.create("kills", "dummy", MCData.Type.start())`
-2. `MCData.scoreboards.set("@a", "kills", 0, MCData.Type.start())`
-3. `MCData.scoreboards.add("@a", "kills", 1, MCData.Type.loop())`
-4. `MCData.scoreboards.remove("@a", "kills", 1, MCData.Type.loop())`
+2. `MCData.scoreboards.set(MCData.Entity.all_players(), "kills", 0, MCData.Type.start())`
+3. `MCData.scoreboards.add(MCData.Entity.all_players(), "kills", 1, MCData.Type.loop())`
+4. `MCData.scoreboards.remove(MCData.Entity.all_players(), "kills", 1, MCData.Type.loop())`
 5. `MCData.scoreboards.show("sidebar", "kills", MCData.Type.start())`
 6. `MCData.scoreboards.delete("kills", MCData.Type.start())`
 ## 🧍‍♂️ Entity Selectors
