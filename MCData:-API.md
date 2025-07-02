@@ -14,9 +14,9 @@ Loads and executes an external Python script from a provided URL.
 
 ### Example:
 
-`MCData.loadstring("https://example.com/script.py")
+`MCData.loadstring("https://example.com/script.py")`
 or
-loadstring("https://example.com/script.py")`
+`loadstring("https://example.com/script.py")`
 
 # cmd(command, type) — Recommended
 Adds a Minecraft command to the Datapack.
