@@ -49,7 +49,7 @@ You only need to call it manually if running the script outside of MCExecutor.
 # 🛠️ Functions Reference
 ## 🧾 General Commands
 1. `MCData.give(MCData.Entity.all_players(), "minecraft:diamond", "{}", 1, MCData.Type.start())`
-2. `MCData.teleport("MCData.Entity.closest_player()", MCData.Vector3(100, 64, 100), MCData.angle(0, 0), MCData.Type.loop())`
+2. `MCData.teleport(MCData.Entity.closest_player(), MCData.Vector3(100, 64, 100), MCData.angle(0, 0), MCData.Type.loop())`
 3. `MCData.summon("minecraft:zombie", MCData.Vector3(100, 64, 100), "", MCData.Type.start())`
 4. `MCData.execute(["if score @a kills matches 10.."], "say Congrats!", MCData.Type.loop())`
 ## 🧮 Scoreboards
